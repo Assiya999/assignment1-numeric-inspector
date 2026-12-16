@@ -18,7 +18,7 @@
 2. **Main NASM program sections:**
 '.data' — where I put starting values and constants ('equ').
 '.bss' — where I reserved space ('resq') for saved values and calculation results.
-'.text' and 'main:' — where the code runs, starting at `main` entry point. SASM also adds 'mov rbp, rsp' for debugging.
+'.text' and 'main:' — where the code runs, starting at 'main' entry point. SASM also adds 'mov rbp, rsp' for debugging.
 3. **Role of registers and memory:** Memory holds data in '.data' and '.bss', while registers are fast places inside the CPU where values are moved and calculated.
 
 
@@ -127,7 +127,7 @@ https://github.com/Assiya999/assignment1-numeric-inspector/blob/main/docs/screen
 
 ##### **F. Reflection**
 
-Doing this assignment helped me see what happens at a low level when code runs. In assembly you have to pay attention to exact sizes (`db`, `dw`, `dd`, `dq`), where data is stored, and which register is used for each step, like `rax` and `rdx` in division.
+Doing this assignment helped me see what happens at a low level when code runs. In assembly you have to pay attention to exact sizes ('db', 'dw', 'dd', 'dq'), where data is stored, and which register is used for each step, like `rax` and `rdx` in division.
 
 Instructions tell the CPU what action to perform, memory stores data, and registers inside the processor act as small, fast spaces that hold values during work and help move data since memory-to-memory transfers cannot be done directly.
 
