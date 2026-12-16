@@ -110,9 +110,11 @@ On x86-64, multi-byte numbers are stored in little-endian order, so the smallest
 | **Signed addition** (`-37 + 8`) | -29 | -29 |
 
 **4.Screenshots**
+Register values: https://github.com/Assiya999/assignment1-numeric-inspector/blob/main/docs/screenshots/photo_2026-12-16_17-36-15.jpg
+https://github.com/Assiya999/assignment1-numeric-inspector/blob/main/docs/screenshots/photo_2026-12-16_17-36-20.jpg
 
-............................................................
-
+Memory values: https://github.com/Assiya999/assignment1-numeric-inspector/blob/main/docs/screenshots/photo_2026-12-16_17-35-53.jpg
+https://github.com/Assiya999/assignment1-numeric-inspector/blob/main/docs/screenshots/photo_2026-12-16_17-36-08.jpg
 
 
 ##### **E. Instructions to Assemble and Run**
