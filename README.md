@@ -96,17 +96,11 @@ On x86-64, multi-byte numbers are stored in little-endian order, so the smallest
 **3. Expected and actual results**
 
 | **Operation** | **Expected** | **Actual** |
-
 | --- | --- | --- |
-
 | **Addition** (`125 + 8`) | 133 | 133 |
-
 | **Subtraction** (`125 - 8`) | 117 | 117 |
-
-| **Multiplication** (`125 \* 8`) | 1000 | 1000 |
-
+| **Multiplication** (`125 * 8`) | 1000 | 1000 |
 | **Division** (`125 / 8`) | Quotient: 15, Remainder: 5 | Quotient: 15, Remainder: 5 |
-
 | **Signed addition** (`-37 + 8`) | -29 | -29 |
 
 **4.Screenshots**
